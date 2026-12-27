@@ -1,0 +1,34 @@
+{
+  "name": "dyoe-agentkit-guard",
+  "version": "0.1.3",
+  "description": "Fail-closed pre-payment guard for AI agents that pay x402 endpoints. Checks the payee with DYOE before the wallet signs; refuses on any missing, expired, mismatched or failed verdict.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": [
+    "index.js",
+    "examples/",
+    "README.md"
+  ],
+  "bin": {
+    "dyoe-guard-demo": "examples/preflight-demo.mjs"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "x402",
+    "agentkit",
+    "ai-agents",
+    "agent-payments",
+    "payment-policy",
+    "fail-closed",
+    "dyoe"
+  ],
+  "author": "DYOE Trust Authority",
+  "license": "MIT",
+  "homepage": "https://agents.dyoeway.org"
+}
